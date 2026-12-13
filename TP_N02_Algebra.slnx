@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TP_N02_Algebra/TP_N02_Algebra.vcxproj" Id="deacdbdf-178c-434f-afdc-b1ca9cc51053" />
+</Solution>

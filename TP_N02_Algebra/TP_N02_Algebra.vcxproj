@@ -158,8 +158,8 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="..\src\cube.cpp" />
+    <ClCompile Include="..\src\line.cpp" />
     <ClCompile Include="..\src\main.cpp" />
-    <ClCompile Include="line.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

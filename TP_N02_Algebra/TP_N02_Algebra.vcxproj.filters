@@ -29,7 +29,7 @@
     <ClCompile Include="..\src\main.cpp">
       <Filter>Archivos de origen</Filter>
     </ClCompile>
-    <ClCompile Include="line.cpp">
+    <ClCompile Include="..\src\line.cpp">
       <Filter>Archivos de origen</Filter>
     </ClCompile>
   </ItemGroup>

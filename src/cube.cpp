@@ -47,8 +47,6 @@ void setStair(std::vector <Cube>& cubes, Cube sCube, int repCount)
 {
 	int topValue = 0;
 
-	//TODO: Comentarios no entiendo el if final de los for y la var topValue
-
 	float lengthY = sCube.lineY1.length; //Alto magnitud vector C
 	float lengthX = sCube.lineX1.length; //Largo magnitud vector A o B
 
